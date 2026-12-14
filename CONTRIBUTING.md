@@ -1,36 +1,35 @@
 # Contributing to The 10-Factor Hire
 
-The standard is shaped by the industry. Three ways to contribute, ordered by accessibility.
+The standard is shaped by the industry. There are three ways to contribute, listed from easiest to most technical.
 
 ## 1. Web form (preferred)
 
-The fastest path. No GitHub account, no markdown, no friction.
+The fastest way. You don't need a GitHub account or markdown.
 
-→ [vetano.com/the-10-factor-hire/contribute](https://vetano.com/the-10-factor-hire/contribute)
+[vetano.com/the-10-factor-hire/contribute](https://vetano.com/the-10-factor-hire/contribute)
 
-Pick a factor (or "general feedback"), write your suggestion in plain text, optionally leave your name. Submissions land in a review queue. We read all of them.
+Pick a factor or "general feedback," write your suggestion in plain text, and leave your name if you want to. Every submission is read.
 
 ## 2. Email
 
-Send a thought, a correction, or an objection.
+Send a thought, a correction or an objection to standard@vetano.com.
 
-→ standard@vetano.com
-
-No format required. Long-form essays, single sentences, edge cases — all welcome.
+No format is required. Long essays, single sentences and edge cases are all welcome.
 
 ## 3. Pull requests and issues
 
-For developers who prefer version control. Open an issue to propose a change, or submit a PR against the relevant file.
+For people who prefer version control. Open an issue to propose a change, or submit a pull request against the relevant file.
 
-- **Doctrine changes** — edit `STANDARD.md` or the relevant file in `/factors`.
-- **Typos and copy edits** — PR directly.
-- **New factors or removed factors** — open an issue first. The 10 are deliberately stable.
+- **Changes to the standard:** edit `STANDARD.md` or the relevant file in `/factors`.
+- **Typos and copy edits:** open a pull request directly.
+- **New or removed factors:** open an issue first. The ten are meant to be stable, and a change to them is a major version.
 
-### PR guidelines
+### Pull request guidelines
 
-- One change per PR. Keep them small and reviewable.
-- Doctrine is vendor-neutral. PRs that name specific platforms or products will be asked to rephrase.
-- The standard binds both sides. PRs that apply a factor to only candidates or only employers will be asked to extend it both ways.
+- One change per pull request. Keep them small and easy to review.
+- The standard is vendor-neutral. Pull requests that name specific platforms or products will be asked to rephrase.
+- Every factor must bind both sides. What each side owes can differ, but a factor that asks something of only candidates or only businesses will be asked to say what the other side owes.
+- Add a line to `CHANGELOG.md` for anything beyond a typo.
 
 ## What gets accepted
 
@@ -39,17 +38,23 @@ For developers who prefer version control. Open an issue to propose a change, or
 - Corrections to factual claims.
 - Better examples of what each factor looks like in practice.
 
-## What does not get accepted into the standard
+## What does not get accepted
 
-- Implementation specifics for any particular platform or product.
+- Implementation details for a particular platform or product.
 - Marketing language.
-- Changes that weaken bidirectionality.
+- Changes that let one side off a factor entirely.
 
 Implementation notes belong in adopters' own documentation, not in the standard.
 
+## Versions
+
+- **Major:** a factor is added, removed or redefined.
+- **Minor:** stronger wording or new examples that keep each factor's meaning.
+- **Patch:** typos and clarifications.
+
 ## Maintainer
 
-[Vetano](https://vetano.com) maintains the standard. The industry shapes it.
+Chris Fairley is the author. [Vetano](https://vetano.com) maintains the standard. The industry shapes it.
 
 ## License
 
