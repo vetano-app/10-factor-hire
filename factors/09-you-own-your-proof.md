@@ -12,7 +12,7 @@ Most hiring tools were built as destinations. To find candidates, you go to the 
 
 This factor says the record belongs to the person who made it. A candidate's verified profile is theirs to send with any application, on any site, in a text message or on a printed card. A business's job post is theirs to put on a careers page, a job board or a QR code in the window. The platform's job is to verify and to keep the proof intact. Distribution belongs to the owner.
 
-Ownership also means access. A resume is a writing test. It favors people who learned its conventions, and it tells you little about people who are excellent at the work but never learned to describe it on paper: career changers, people who came up through trades, people writing in a second language. The same thing happens to small businesses that can't match the job posts large employers pay professionals to write. When the proof is the work, both get a fair look.
+Ownership also means access. A resume is a writing test. It favors people who learned its conventions, and it tells you little about people who are excellent at the work but never learned to describe it on paper: career changers, people who came up through trades, people writing in a second language. The same thing happens to small businesses that can't match the job posts large companies pay professionals to write. When the proof is the work, both get a fair look.
 
 Two rules follow. No one pays to be reviewed: applying is free, and every applicant reaches a person. And contact details stay with the candidate until they choose to share them, by applying or by accepting a request.
 
